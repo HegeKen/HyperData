@@ -7,11 +7,13 @@
 	"code": "PG",
 	"supports": [
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -143,6 +145,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS4.0.8.0.XPGMIXM": {
+					"os": "OS4.0.8.0.XPGMIXM",
+					"android": "17.0",
+					"release": "2026-11-27",
+					"aspatch": "2026-10-01",
+					"recovery": "spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip",
+					"fastboot": ""
+				},
 				"OS3.0.303.0.WPGMIXM": {
 					"os": "OS3.0.303.0.WPGMIXM",
 					"android": "16.0",
