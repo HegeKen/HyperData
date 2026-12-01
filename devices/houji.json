@@ -9,12 +9,14 @@
 		"OS1.0",
 		"OS1.1",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -305,6 +307,15 @@
 				"chinaunicom"
 			],
 			"roms": {
+				"OS4.0.2.0.XNCCNXM": {
+					"os": "OS4.0.2.0.XNCCNXM",
+					"android": "17.0",
+					"release": "2026-12-01",
+					"aspatch": "2026-11-01",
+					"recovery": "houji-ota_full-OS4.0.2.0.XNCCNXM-user-17.0-967212a3b0.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.307.0.WNCCNXM": {
 					"os": "OS3.0.307.0.WNCCNXM",
 					"android": "16.0",
