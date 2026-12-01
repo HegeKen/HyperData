@@ -8,12 +8,14 @@
 	"supports": [
 		"OS1.0",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "foldable",
 	"miui": "no",
@@ -176,6 +178,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XNICNXM": {
+					"os": "OS4.0.2.0.XNICNXM",
+					"android": "17.0",
+					"release": "2026-12-01",
+					"aspatch": "2026-11-01",
+					"recovery": "ruyi-ota_full-OS4.0.2.0.XNICNXM-user-17.0-238b0d45b7.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.306.0.WNICNXM": {
 					"os": "OS3.0.306.0.WNICNXM",
 					"android": "16.0",
