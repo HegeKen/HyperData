@@ -588,6 +588,126 @@
 					"fastboot": ""
 				}
 			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS 土耳其正式版",
+				"en": "Xiaomi HyperOS Turkey Stable"
+			},
+			"branchCode": "madrid_tr_global",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "小米 18 Pro Max",
+				"en": "Xiaomi 18 Pro Max"
+			},
+			"idtag": "TRSO",
+			"tag": "TRXM",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				""
+			],
+			"region": "tr",
+			"zone": "2",
+			"ep": "0",
+			"roms": {
+				"OS4.0.2.0.XEOTRXM": {
+					"os": "OS4.0.2.0.XEOTRXM",
+					"android": "17.0",
+					"release": "2026-12-02",
+					"aspatch": "2026-10-01",
+					"recovery": "madrid_tr_global-ota_full-OS4.0.2.0.XEOTRXM-user-17.0-7977e46995.zip",
+					"fastboot": ""
+				}
+			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS 拉丁美洲Claro运营商定制版",
+				"en": "Xiaomi HyperOS Latin America Claro Carrier Edition"
+			},
+			"branchCode": "madrid_lm_cr_global",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "小米 18 Pro Max",
+				"en": "Xiaomi 18 Pro Max"
+			},
+			"idtag": "LMCR",
+			"tag": "LMCR",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"cr"
+			],
+			"region": "lm",
+			"zone": "2",
+			"ep": "0",
+			"roms": {
+				"OS4.0.3.0.XEOLMCR": {
+					"os": "OS4.0.3.0.XEOLMCR",
+					"android": "17.0",
+					"release": "2026-12-02",
+					"aspatch": "2026-11-01",
+					"recovery": "madrid_lm_cr_global-ota_full-OS4.0.3.0.XEOLMCR-user-17.0-729857768c.zip",
+					"fastboot": ""
+				}
+			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS 墨西哥Telcel运营商定制版",
+				"en": "Xiaomi HyperOS Mexico Telcel Carrier Edtion"
+			},
+			"branchCode": "madrid_mx_tc_global",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "小米 18 Pro Max",
+				"en": "Xiaomi 18 Pro Max"
+			},
+			"idtag": "MXTC",
+			"tag": "MXTC",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"tc"
+			],
+			"region": "mx",
+			"zone": "2",
+			"ep": "0",
+			"roms": {
+				"OS4.0.2.0.XEOMXTC": {
+					"os": "OS4.0.2.0.XEOMXTC",
+					"android": "17.0",
+					"release": "2026-12-02",
+					"aspatch": "2026-10-01",
+					"recovery": "madrid_mx_tc_global-ota_full-OS4.0.2.0.XEOMXTC-user-17.0-2c740f27b0.zip",
+					"fastboot": ""
+				}
+			}
 		}
 	]
 }
