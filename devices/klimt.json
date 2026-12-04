@@ -7,7 +7,8 @@
 	"code": "OS",
 	"supports": [
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"15.0",
@@ -463,6 +464,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS4.0.7.0.XOSEUXM": {
+					"os": "OS4.0.7.0.XOSEUXM",
+					"android": "17.0",
+					"release": "2026-12-03",
+					"aspatch": "2026-11-01",
+					"recovery": "klimt_eea_global-ota_full-OS4.0.7.0.XOSEUXM-user-17.0-fdeced3d39.zip",
+					"fastboot": ""
+				},
 				"OS3.0.342.0.XOSEUXM": {
 					"os": "OS3.0.342.0.XOSEUXM",
 					"android": "17.0",
