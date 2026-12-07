@@ -8,12 +8,14 @@
 	"supports": [
 		"OS1.0",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -144,6 +146,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.1.0.XNLCNXM": {
+					"os": "OS4.0.1.0.XNLCNXM",
+					"android": "17.0",
+					"release": "2026-12-07",
+					"aspatch": "2026-11-01",
+					"recovery": "duchamp-ota_full-OS4.0.1.0.XNLCNXM-user-17.0-615c5c10a4.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.305.0.WNLCNXM": {
 					"os": "OS3.0.305.0.WNLCNXM",
 					"android": "16.0",

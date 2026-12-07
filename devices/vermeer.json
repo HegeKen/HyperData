@@ -8,12 +8,14 @@
 	"supports": [
 		"OS1.0",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -168,6 +170,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XNKCNXM": {
+					"os": "OS4.0.2.0.XNKCNXM",
+					"android": "17.0",
+					"release": "2026-12-07",
+					"aspatch": "2026-11-01",
+					"recovery": "vermeer-ota_full-OS4.0.2.0.XNKCNXM-user-17.0-089177a947.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.308.0.WNKCNXM": {
 					"os": "OS3.0.308.0.WNKCNXM",
 					"android": "16.0",
