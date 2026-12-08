@@ -17,7 +17,7 @@ SCRIPTS = [
 	"getNewBranch.py",
 	"OTAFormer.py",
 	"OTAFull.py",
-	"XFUFull.py",
+	"import_rss_roms.py",
 	"getCurrentFastboot.py",
 	"sync_roms_from_db.py",
 	"test2.py",
