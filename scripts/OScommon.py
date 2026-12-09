@@ -207,8 +207,8 @@ CHANGELOG_RETRY = 3
 CHANGELOG_TIMEOUT = (10, 30)
 
 
-unreleased = ['yanan', 'warsaw_y', 'moscow', 'brussels', 'chicago', 'pond', 'suiren', 'zephyr', 'coral']
-currentStable = ['darwin', 'yanan', 'warsaw_y', 'hongkong', 'madrid', 'yupei_d', 'donghai', 'shuntian',
+unreleased = ['venice', 'yanan', 'warsaw_y', 'moscow', 'brussels', 'chicago', 'pond', 'suiren', 'zephyr', 'coral']
+currentStable = ['venice', 'darwin', 'yanan', 'warsaw_y', 'hongkong', 'madrid', 'yupei_d', 'donghai', 'shuntian',
                  'lhasa', 'yingtian', 'brussels', 'chicago', 'athens', 'songyuan', 'steppe', 'leedsa', 'mist', 'iolite', 'moscow',  'pond',
 								 'warsaw', 'chagall','warhol', 'erhu', 'byron', 'guitar', 'yili', 'prague', 'somalia', 'zephyr', 'suiren', 'coral', 'arctic', 'dew',
 								 'klee', 'dash', 'piano', 'yupei', 'pudding', 'nezha', 'flute', 'organ', 'spinel','charoite','annibale', 'myron',
@@ -2580,6 +2580,8 @@ flags = {
 	"miro_demo":"miro",
 	"garnet": "garnet",
 	"GARNET": "garnet",
+	"venice": "venice",
+	"venice_demo": "venice",
 	"earth_id_global": "earth",
 	"EARTHIDGlobal": "earth",
 	"rock_id_global": "rock",
