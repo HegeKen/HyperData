@@ -8,12 +8,14 @@
 	"supports": [
 		"OS1.0",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "yes",
@@ -435,6 +437,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XMBCNXM": {
+					"os": "OS4.0.2.0.XMBCNXM",
+					"android": "17.0",
+					"release": "2026-12-15",
+					"aspatch": "2026-11-01",
+					"recovery": "nuwa-ota_full-OS4.0.2.0.XMBCNXM-user-17.0-181df98945.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.312.0.WMBCNXM": {
 					"os": "OS3.0.312.0.WMBCNXM",
 					"android": "16.0",

@@ -1,8 +1,132 @@
 {
   "recent": {
-    "time": "2026-12-14 23:54:11",
+    "time": "2026-12-15 13:29:10",
     "developing": "no",
     "roms": {
+      "hongkong": {
+        "name": {
+          "zh": "小米 18 Pro",
+          "en": "Xiaomi 18 Pro"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS4.0.8.0.XFRMIXM"
+          }
+        ]
+      },
+      "socrates": {
+        "name": {
+          "zh": "Redmi K60 Pro",
+          "en": "Redmi K60 Pro"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS3.0.305.0.WMKCNXM"
+          }
+        ]
+      },
+      "sheng": {
+        "name": {
+          "zh": "小米平板 6S Pro 12.4",
+          "en": "Xiaomi Pad 6S Pro 12.4"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS4.0.4.0.XNXCNXM"
+          }
+        ]
+      },
+      "fuxi": {
+        "name": {
+          "zh": "小米 13",
+          "en": "Xiaomi 13"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS4.0.2.0.XMCCNXM"
+          },
+          {
+            "insert_date": "2026-12-14",
+            "version": "OS1.0.20.0.UMCCNXM"
+          }
+        ]
+      },
+      "ishtar": {
+        "name": {
+          "zh": "小米 13 Ultra",
+          "en": "Xiaomi 13 Ultra"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS4.0.2.0.XMACNXM"
+          }
+        ]
+      },
+      "nuwa": {
+        "name": {
+          "zh": "小米 13 Pro",
+          "en": "Xiaomi 13 Pro"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS4.0.2.0.XMBCNXM"
+          }
+        ]
+      },
+      "babylon": {
+        "name": {
+          "zh": "小米 MIX Fold 3",
+          "en": "Xiaomi MIX Fold 3"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS4.0.2.0.XMVCNXM"
+          }
+        ]
+      },
+      "erhu": {
+        "name": {
+          "zh": "REDMI Pad 2 SE 4G",
+          "en": "REDMI Pad 2 SE 4G"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS3.0.303.0.WDOCNXM"
+          },
+          {
+            "insert_date": "2026-12-13",
+            "version": "OS3.0.303.0.WDOTWXM"
+          }
+        ]
+      },
+      "brussels": {
+        "name": {
+          "zh": "REDMI Note 17 Pro Max",
+          "en": "REDMI Note 17 Pro Max"
+        },
+        "versions": [
+          {
+            "insert_date": "2026-12-15",
+            "version": "OS3.0.307.0.WDRJPXM"
+          },
+          {
+            "insert_date": "2026-12-14",
+            "version": "OS3.0.304.0.WDRIDXM"
+          },
+          {
+            "insert_date": "2026-12-14",
+            "version": "OS3.0.305.0.WDRINXM"
+          }
+        ]
+      },
       "rodin": {
         "name": {
           "zh": "REDMI Turbo 4 / POCO X7 Pro",
@@ -103,22 +227,6 @@
           }
         ]
       },
-      "brussels": {
-        "name": {
-          "zh": "REDMI Note 17 Pro Max",
-          "en": "REDMI Note 17 Pro Max"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-14",
-            "version": "OS3.0.304.0.WDRIDXM"
-          },
-          {
-            "insert_date": "2026-12-14",
-            "version": "OS3.0.305.0.WDRINXM"
-          }
-        ]
-      },
       "spinel": {
         "name": {
           "zh": "REDMI Note 15 4G",
@@ -211,18 +319,6 @@
           }
         ]
       },
-      "fuxi": {
-        "name": {
-          "zh": "小米 13",
-          "en": "Xiaomi 13"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-14",
-            "version": "OS1.0.20.0.UMCCNXM"
-          }
-        ]
-      },
       "pudding": {
         "name": {
           "zh": "小米 17",
@@ -236,10 +332,6 @@
           {
             "insert_date": "2026-12-14",
             "version": "OS4.0.4.0.XPCEUXM"
-          },
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.8.0.XPCCNXM"
           }
         ]
       },
@@ -308,10 +400,6 @@
           {
             "insert_date": "2026-12-14",
             "version": "OS4.0.1.0.XOKIDXM"
-          },
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.2.0.XOKEUXM"
           }
         ]
       },
@@ -324,10 +412,6 @@
           {
             "insert_date": "2026-12-14",
             "version": "OS4.0.1.0.XNNEUXM"
-          },
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS3.0.5.0.WNNJPXM"
           }
         ]
       },
@@ -479,18 +563,6 @@
           }
         ]
       },
-      "erhu": {
-        "name": {
-          "zh": "REDMI Pad 2 SE 4G",
-          "en": "REDMI Pad 2 SE 4G"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-13",
-            "version": "OS3.0.303.0.WDOTWXM"
-          }
-        ]
-      },
       "ruyi": {
         "name": {
           "zh": "小米 MIX Flip",
@@ -580,10 +652,6 @@
           {
             "insert_date": "2026-12-09",
             "version": "OS4.0.3.0.XEOMIDC"
-          },
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.36.0.XEOCNXM"
           }
         ]
       },
@@ -652,10 +720,6 @@
           {
             "insert_date": "2026-12-10",
             "version": "OS4.0.7.0.XPUCNXM"
-          },
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS3.0.304.0.WPUMIDC"
           }
         ]
       },
@@ -680,70 +744,6 @@
           {
             "insert_date": "2026-12-10",
             "version": "OS3.0.305.0.WOUJPXM"
-          }
-        ]
-      },
-      "hongkong": {
-        "name": {
-          "zh": "小米 18 Pro",
-          "en": "Xiaomi 18 Pro"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.36.0.XFRCNXM"
-          },
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.7.0.XFRMIXM"
-          }
-        ]
-      },
-      "steppe": {
-        "name": {
-          "zh": "REDMI M100",
-          "en": "REDMI M100"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.1.0.XAVEUXM"
-          }
-        ]
-      },
-      "beryl": {
-        "name": {
-          "zh": "Redmi Note 14 5G / POCO M7 Pro 5G",
-          "en": "Redmi Note 14 5G / POCO M7 Pro 5G"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.1.0.XOQEUXM"
-          }
-        ]
-      },
-      "obsidian": {
-        "name": {
-          "zh": "Redmi Note 14 Pro 4G",
-          "en": "Redmi Note 14 Pro 4G"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.2.0.XOFMIXM"
-          }
-        ]
-      },
-      "leedsa": {
-        "name": {
-          "zh": "REDMI 17 / POCO C95 Pro",
-          "en": "REDMI 17 / POCO C95 Pro"
-        },
-        "versions": [
-          {
-            "insert_date": "2026-12-08",
-            "version": "OS4.0.1.0.XDTTRXM"
           }
         ]
       }
