@@ -749,6 +749,49 @@
 					"fastboot": ""
 				}
 			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS Beta",
+				"en": "Xiaomi HyperOS Beta"
+			},
+			"branchCode": "madrid",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "小米 18 Pro Max",
+				"en": "Xiaomi 18 Pro Max"
+			},
+			"idtag": "CnOB",
+			"tag": "CNXM",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"",
+				"chinatelecom",
+				"chinamobile",
+				"chinaunicom"
+			],
+			"region": "cn",
+			"zone": "1",
+			"ep": "0",
+			"roms": {
+				"OS4.0.100.1.XEOCNXM": {
+					"os": "OS4.0.100.1.XEOCNXM",
+					"android": "17.0",
+					"release": "2026-12-17",
+					"aspatch": "2026-12-01",
+					"recovery": "madrid-ota_full-OS4.0.100.1.XEOCNXM-user-17.0-3b22d6196e.zip",
+					"fastboot": ""
+				}
+			}
 		}
 	]
 }

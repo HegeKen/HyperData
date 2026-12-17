@@ -182,6 +182,49 @@
 					"fastboot": "yingtian_demo-images-OS4.0.3.0.XBMCNDM-user-20260905.0000.00-17.0-cn-ec22b4f68c.tgz"
 				}
 			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS Beta",
+				"en": "Xiaomi HyperOS Beta"
+			},
+			"branchCode": "yingtian",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "小米平板 9 Pro Max",
+				"en": "Xiaomi Pad 9 Pro Max"
+			},
+			"idtag": "CnOB",
+			"tag": "CNXM",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"",
+				"chinatelecom",
+				"chinamobile",
+				"chinaunicom"
+			],
+			"region": "cn",
+			"zone": "1",
+			"ep": "0",
+			"roms": {
+				"OS4.0.100.1.XBMCNXM": {
+					"os": "OS4.0.100.1.XBMCNXM",
+					"android": "17.0",
+					"release": "2026-12-17",
+					"aspatch": "2026-12-01",
+					"recovery": "yingtian-ota_full-OS4.0.100.1.XBMCNXM-user-17.0-472fce4e35.zip",
+					"fastboot": ""
+				}
+			}
 		}
 	]
 }

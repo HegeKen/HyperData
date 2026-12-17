@@ -707,6 +707,49 @@
 					"fastboot": ""
 				}
 			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS Beta",
+				"en": "Xiaomi HyperOS Beta"
+			},
+			"branchCode": "hongkong",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "小米 18 Pro",
+				"en": "Xiaomi 18 Pro"
+			},
+			"idtag": "CnOB",
+			"tag": "CNXM",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"",
+				"chinatelecom",
+				"chinamobile",
+				"chinaunicom"
+			],
+			"region": "cn",
+			"zone": "1",
+			"ep": "0",
+			"roms": {
+				"OS4.0.100.1.XFRCNXM": {
+					"os": "OS4.0.100.1.XFRCNXM",
+					"android": "17.0",
+					"release": "2026-12-17",
+					"aspatch": "2026-12-01",
+					"recovery": "hongkong-ota_full-OS4.0.100.1.XFRCNXM-user-17.0-e4f653ebfb.zip",
+					"fastboot": ""
+				}
+			}
 		}
 	]
 }

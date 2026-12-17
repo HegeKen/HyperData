@@ -108,6 +108,49 @@
 					"fastboot": ""
 				}
 			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS Beta",
+				"en": "Xiaomi HyperOS Beta"
+			},
+			"branchCode": "venice",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "小米 18",
+				"en": "Xiaomi 18"
+			},
+			"idtag": "CnOB",
+			"tag": "CNXM",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"",
+				"chinatelecom",
+				"chinamobile",
+				"chinaunicom"
+			],
+			"region": "cn",
+			"zone": "1",
+			"ep": "0",
+			"roms": {
+				"OS4.0.100.1.XEQCNXM": {
+					"os": "OS4.0.100.1.XEQCNXM",
+					"android": "17.0",
+					"release": "2026-12-17",
+					"aspatch": "2026-12-01",
+					"recovery": "venice-ota_full-OS4.0.100.1.XEQCNXM-user-17.0-c454092396.zip",
+					"fastboot": ""
+				}
+			}
 		}
 	]
 }

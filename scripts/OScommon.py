@@ -4826,6 +4826,9 @@ def create_branch(devdata, device, code, tag=None, region=None, zone=None, branc
 	rest = code
 	if device and rest.startswith(device + "_"):
 		rest = rest[len(device) + 1:]
+	elif device and rest == device:
+		# 大陆分支的 branchCode 就是机型代号，不能把机型名当成运营商
+		rest = ""
 	if rest.endswith("_global"):
 		rest = rest[:-len("_global")]
 	parts = rest.split("_") if rest else []
@@ -4952,7 +4955,13 @@ def add_rom_to_json(device, code, android, version, filetype, filename, devdata=
 			version_parts = version.split(".")
 			
 			# 优先检查特殊版本标识
-			if '.EP.STDEE' in version or 'EPSTDE' in version:
+			if '.BETA' in version:
+				# 体验增强版 Beta，对应 Beta 分支
+				target_idtag = "Beta"
+			elif 'PRE-DPP' in version or 'PRE_DPP' in version:
+				# 开发者预览版
+				target_idtag = "ADPG" if "global" in filename else "ADPC"
+			elif '.EP.STDEE' in version or 'EPSTDE' in version:
 				# 政企版：通过 idtag 或 ep 字段匹配
 				for idx, branch_info in enumerate(devdata.get("branches", [])):
 					if branch_info.get("idtag") in ("EPSTD", "STDEE") or branch_info.get("ep") == "1":
@@ -4965,6 +4974,8 @@ def add_rom_to_json(device, code, android, version, filetype, filename, devdata=
 					target_idtag = "ADPG"
 				else:
 					target_idtag = "ADPC"
+			elif version.startswith("OS1."):
+				target_idtag = "CnOO"  # OS1 无 Beta 概念，均为正式版
 			elif len(version_parts) >= 4:
 				build_number = int(version_parts[3])
 				revision_number = int(version_parts[2])
@@ -4986,8 +4997,9 @@ def add_rom_to_json(device, code, android, version, filetype, filename, devdata=
 					match_method = f"idtag:{target_idtag}"
 					break
 
-	# 只有当 idtag 匹配失败时，才尝试 code 匹配
-	if target_branch is None:
+	# 只有当 idtag 未命中且无法确定目标 idtag 时，才尝试 code 匹配
+	# CNXM 已判定为正式版/Beta 版时禁止退化匹配，否则 Beta 版会被写入同 branchCode 的正式版分支
+	if target_branch is None and not target_idtag:
 		# 对于非CNXM版本，检查特殊版本标识
 		if 'PRE-DPP' in version or 'PRE_DPP' in version:
 			# 国际版开发者预览版，寻找 ADPG 分支
@@ -5035,7 +5047,7 @@ def add_rom_to_json(device, code, android, version, filetype, filename, devdata=
 					match_method = f"code:{code} (only one)"
 	
 	# 如果仍然没有找到匹配的分支，尝试单独使用tag匹配（针对海外分支）
-	if target_branch is None:
+	if target_branch is None and not target_idtag:
 		# 再次尝试从版本号中提取tag
 		version_parts = version.split(".")
 		version_tag = None
@@ -5057,8 +5069,9 @@ def add_rom_to_json(device, code, android, version, filetype, filename, devdata=
 	
 	# 如果仍未找到匹配分支，自动创建新分支
 	if target_branch is None:
-		# 优先使用传入的 tag，其次从版本号提取（例如 OS3.0.302.0.WNFMXTC -> MXTC）
-		branch_tag = tag
+		# 目标 idtag 已判定时优先使用，保证创建的是正式版/Beta 版等正确分支
+		# 否则优先使用传入的 tag，其次从版本号提取（例如 OS3.0.302.0.WNFMXTC -> MXTC）
+		branch_tag = target_idtag or tag
 		if not branch_tag:
 			version_parts_for_tag = version.split(".")
 			if len(version_parts_for_tag) >= 5 and len(version_parts_for_tag[4]) >= 4:

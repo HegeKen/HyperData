@@ -70,14 +70,35 @@ def infer_android(version):
 	return ''
 
 
+CNXM_SPECIAL_MARKS = ('.BETA', 'PRE-DPP', 'PRE_DPP', 'STABLE-DPP', 'EP.STDEE', 'EPSTDE')
+
+
+def cnxm_idtag(version):
+	"""CNXM 版本按构建号判定分支类型：build 0 -> CnOO 正式版，否则 CnOB Beta 版
+
+	OS1 没有 Beta 概念，统一为正式版；.BETA / PRE-DPP / STABLE-DPP / EP 等特殊版本
+	有独立分支，返回 None 交由其他规则处理。
+	"""
+	if 'CNXM' not in version or any(mark in version for mark in CNXM_SPECIAL_MARKS):
+		return None
+	if version.startswith('OS1.'):
+		return 'CnOO'
+	parts = version.split('.')
+	try:
+		return 'CnOO' if int(parts[3]) == 0 else 'CnOB'
+	except (ValueError, IndexError):
+		return 'CnOB'
+
+
 def resolve_branch(devdata, code, db_tag, version):
 	"""确定数据库记录在 JSON 中对应的分支
 
 	优先级：
 	1. EP 政企版（版本含 EP.STDEE，数据库 code 可能不带 _ep_stdee 后缀）
 	2. .BETA 后缀的 Beta 分支
-	3. branchCode == code 且 idtag == 数据库 tag（权威匹配）
-	4. CNXM 版本按构建号回退（build 0 -> CnOO 正式版，否则 CnOB 测试版）
+	3. CNXM 版本按构建号判定（优先于数据库 tag，避免 Beta 版被写入正式版分支）；
+	   目标分支不存在时返回 None，由调用方补建，不退化到同 branchCode 的正式版分支
+	4. branchCode == code 且 idtag == 数据库 tag（权威匹配）
 	5. 非 CNXM 版本按版本号末尾 tag（如 EUXM/IDXM）匹配
 	6. branchCode 唯一候选直接使用
 	"""
@@ -99,7 +120,15 @@ def resolve_branch(devdata, code, db_tag, version):
 			if b.get('idtag') == db_tag or b.get('idtag') == 'Beta':
 				return b
 
-	# 3. code + 数据库 idtag 精确匹配
+	# 3. CNXM 按构建号判定（Beta 版绝不能写入正式版分支）
+	want = cnxm_idtag(version)
+	if want:
+		for b in same_code():
+			if b.get('idtag') == want:
+				return b
+		return None
+
+	# 4. code + 数据库 idtag 精确匹配
 	exact = [b for b in same_code() if b.get('idtag') == db_tag]
 	if len(exact) == 1:
 		return exact[0]
@@ -109,17 +138,6 @@ def resolve_branch(devdata, code, db_tag, version):
 			if version in b.get('roms', {}):
 				return b
 		return exact[0]
-
-	# 4. CNXM 按构建号判定
-	if 'CNXM' in version:
-		parts = version.split('.')
-		try:
-			want = 'CnOO' if int(parts[3]) == 0 else 'CnOB'
-		except (ValueError, IndexError):
-			want = 'CnOB'
-		for b in same_code():
-			if b.get('idtag') == want:
-				return b
 
 	# 5. 版本号末尾 tag 匹配（如 OS...EUXM 取最后 4 位）
 	parts = version.split('.')
@@ -249,13 +267,24 @@ def sync_hyperos_to_json(dry_run=False, only_devices=None):
 			continue
 
 		branch = resolve_branch(devdata, code, db_tag, version)
+
+		# 版本已在其他分支（数据库 tag 漂移）：不重复收录，也不补建空分支
+		other = [b.get('idtag') for b in devdata.get('branches', []) if version in b.get('roms', {})]
+		if branch is None and other:
+			stats['in_other'] += 1
+			if dry_run:
+				print(f"＝ id= {rom_id} {device} {version}：目标分支未匹配，"
+					  f"实际已在 {', '.join(other)}，跳过")
+			continue
+
 		if branch is None:
 			if not code:
 				print(f"✗ id=  {rom_id} {device} {version}：数据库 code 为空，无法创建分支，跳过")
 				stats['no_branch'] += 1
 				continue
 			# 复用 OScommon.create_branch 直接补建分支（名称/区域/运营商取自 device-template.json）
-			branch_tag = db_tag
+			# CNXM 版本以构建号判定结果为准，确保 Beta 版补建的是 Beta 分支
+			branch_tag = cnxm_idtag(version) or db_tag
 			if not branch_tag:
 				parts = version.split('.')
 				if len(parts) >= 5 and len(parts[4]) >= 4:
@@ -278,7 +307,6 @@ def sync_hyperos_to_json(dry_run=False, only_devices=None):
 			continue
 
 		# 版本已在其他分支（数据库 tag 漂移）：不重复收录
-		other = [b.get('idtag') for b in devdata.get('branches', []) if version in b.get('roms', {})]
 		if other:
 			stats['in_other'] += 1
 			if dry_run:
