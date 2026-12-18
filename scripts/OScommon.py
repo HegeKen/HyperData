@@ -4067,7 +4067,7 @@ def query_device_by_code_or_branchcode(value):
 	if not value:
 		return None
 	sql = ("SELECT code, device, tag, region, carrier, branchcode FROM devices "
-			"WHERE LOWER(code) = LOWER(%s) OR LOWER(branchcode) = LOWER(%s)") % (stringify(value), stringify(value))
+			"WHERE LOWER(code) = LOWER(%s) OR LOWER(branchcode) = LOWER(%s) ORDER BY id ASC LIMIT 1") % (stringify(value), stringify(value))
 	return db_job_latest(sql)
 
 def sync_device_branch_record(device, code, tag, region, carrier, version=None):
@@ -4098,6 +4098,38 @@ def sync_device_branch_record(device, code, tag, region, carrier, version=None):
 				   _val(devcode), _val(carrier_value), _val(code)))
 	db_job_latest(ins_sql)
 	print(f"已同步 devices 表: {device} - {code}")
+
+_devices_columns = None
+
+def ensure_cnob_device_record(device):
+	"""CNXM Beta 版入库时补齐 devices 表分支记录（已存在则跳过）
+
+	devices 表通常只有 CnOO 记录：整行复制该记录并把 tag 改为 CnOB，
+	无需再手工维护 Beta 分支的机型信息。
+	"""
+	global _devices_columns
+	if not device:
+		return
+	exists_sql = ("SELECT id FROM devices WHERE LOWER(device) = LOWER(%s) AND tag = 'CnOB' LIMIT 1"
+				  % stringify(device))
+	if db_job_latest(exists_sql):
+		return
+	if _devices_columns is None:
+		_devices_columns = [row[0] for row in db_job("SHOW COLUMNS FROM devices") if row[0] != 'id']
+	if not _devices_columns:
+		return
+	columns = ', '.join(f'`{col}`' for col in _devices_columns)
+	base = db_job_params(
+		f"SELECT {columns} FROM devices WHERE LOWER(device) = LOWER(%s) AND tag = 'CnOO' ORDER BY id ASC LIMIT 1",
+		(device,))
+	if not base:
+		print(f"devices 表缺少 {device} 的 CnOO 记录，无法复制出 CnOB")
+		return
+	values = list(base[0])
+	values[_devices_columns.index('tag')] = 'CnOB'
+	placeholders = ', '.join(['%s'] * len(_devices_columns))
+	db_job_params(f"INSERT INTO devices ({columns}) VALUES ({placeholders})", tuple(values))
+	print(f"已同步 devices 表: {device} - {values[_devices_columns.index('code')]} (CnOB)")
 
 def getBranchcode(filename):
 	if filename.endswith(".zip"):
@@ -4580,6 +4612,10 @@ def checkDatabase(device, code, android, version, rom_type, bigver, region,tag,z
 			% (stringify(code), stringify(version)))
 		if new_row:
 			supplement_rom_info(new_row[0])
+
+	# CNXM Beta 版入库时补齐 devices 表的分支记录
+	if tag == "CnOB" and "CNXM" in version:
+		ensure_cnob_device_record(device)
 
 
 # ==================== 写入后完整性检查与补录 ====================
