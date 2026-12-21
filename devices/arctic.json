@@ -6,10 +6,12 @@
 	},
 	"code": "BV",
 	"supports": [
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -45,6 +47,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS4.0.3.0.XBVMIXM": {
+					"os": "OS4.0.3.0.XBVMIXM",
+					"android": "17.0",
+					"release": "2026-12-17",
+					"aspatch": "2026-12-01",
+					"recovery": "arctic_global-ota_full-OS4.0.3.0.XBVMIXM-user-17.0-908f6953b5.zip",
+					"fastboot": ""
+				},
 				"OS3.0.14.0.WBVMIXM": {
 					"os": "OS3.0.14.0.WBVMIXM",
 					"android": "16.0",

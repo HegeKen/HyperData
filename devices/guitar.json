@@ -6,10 +6,12 @@
 	},
 	"code": "DN",
 	"supports": [
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "tablet",
 	"miui": "no",
@@ -48,6 +50,14 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.3.0.XDNCNXM": {
+					"os": "OS4.0.3.0.XDNCNXM",
+					"android": "17.0",
+					"release": "2026-12-21",
+					"aspatch": "2026-11-01",
+					"recovery": "guitar-ota_full-OS4.0.3.0.XDNCNXM-user-17.0-996b5f3ab9.zip",
+					"fastboot": ""
+				},
 				"OS3.0.304.0.WDNCNXM": {
 					"os": "OS3.0.304.0.WDNCNXM",
 					"android": "16.0",
@@ -118,7 +128,7 @@
 					"release": "2026-12-11",
 					"aspatch": "2026-10-01",
 					"recovery": "guitar_tw_global-ota_full-OS3.0.304.0.WDNTWXM-user-16.0-f5425b6560.zip",
-					"fastboot": ""
+					"fastboot": "guitar_tw_global_images_OS3.0.304.0.WDNTWXM_20261114.0000.00_16.0_tw_c60b8528f7.tgz"
 				},
 				"OS3.0.303.0.WDNTWXM": {
 					"os": "OS3.0.303.0.WDNTWXM",

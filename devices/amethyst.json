@@ -9,12 +9,14 @@
 		"OS1.0",
 		"OS2.0",
 		"OS3.0",
-		"OS2.2"
+		"OS2.2",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -54,6 +56,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.1.0.XOPCNXM": {
+					"os": "OS4.0.1.0.XOPCNXM",
+					"android": "17.0",
+					"release": "2026-12-21",
+					"aspatch": "2026-11-01",
+					"recovery": "amethyst-ota_full-OS4.0.1.0.XOPCNXM-user-17.0-7fe4a81d8e.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.306.0.WOPCNXM": {
 					"os": "OS3.0.306.0.WOPCNXM",
 					"android": "16.0",

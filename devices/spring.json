@@ -8,11 +8,13 @@
 	"supports": [
 		"OS2.0",
 		"OS3.0",
-		"OS2.2"
+		"OS2.2",
+		"OS4.0"
 	],
 	"android": [
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -53,6 +55,16 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.3.0.XOUCNXM": {
+					"os": "OS4.0.3.0.XOUCNXM",
+					"android": "17.0",
+					"release": "2026-12-21",
+					"aspatch": "2026-12-01",
+					"recovery": "spring-ota_full-OS4.0.3.0.XOUCNXM-user-17.0-a691da5b1d.zip",
+					"fastboot": "",
+					"ctelecom": "",
+					"cnmobile": ""
+				},
 				"OS3.0.304.0.WOUCNXM": {
 					"os": "OS3.0.304.0.WOUCNXM",
 					"android": "16.0",

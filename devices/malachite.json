@@ -8,12 +8,14 @@
 	"supports": [
 		"OS1.0",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -53,6 +55,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.3.0.XOOCNXM": {
+					"os": "OS4.0.3.0.XOOCNXM",
+					"android": "17.0",
+					"release": "2026-12-21",
+					"aspatch": "2026-12-01",
+					"recovery": "malachite-ota_full-OS4.0.3.0.XOOCNXM-user-17.0-f5b57ffe58.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.309.0.WOOCNXM": {
 					"os": "OS3.0.309.0.WOOCNXM",
 					"android": "16.0",
@@ -646,6 +657,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XOOMIXM": {
+					"os": "OS4.0.2.0.XOOMIXM",
+					"android": "17.0",
+					"release": "2026-12-16",
+					"aspatch": "2026-12-01",
+					"recovery": "malachite_global-ota_full-OS4.0.2.0.XOOMIXM-user-17.0-5991fb3016.zip",
+					"fastboot": ""
+				},
 				"OS3.0.306.0.WOOMIXM": {
 					"os": "OS3.0.306.0.WOOMIXM",
 					"android": "16.0",
