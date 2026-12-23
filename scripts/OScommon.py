@@ -208,7 +208,7 @@ CHANGELOG_TIMEOUT = (10, 30)
 
 
 unreleased = ['yanan', 'warsaw_y', 'moscow', 'brussels', 'chicago', 'pond', 'suiren', 'zephyr', 'coral']
-currentStable = ['venice', 'darwin', 'yanan', 'warsaw_y', 'hongkong', 'madrid', 'yupei_d', 'donghai', 'shuntian',
+currentStable = ['zadar', 'canberra', 'venice', 'darwin', 'yanan', 'warsaw_y', 'hongkong', 'madrid', 'yupei_d', 'donghai', 'shuntian',
                  'lhasa', 'yingtian', 'brussels', 'chicago', 'athens', 'songyuan', 'steppe', 'leedsa', 'mist', 'iolite', 'moscow',  'pond',
 								 'warsaw', 'chagall','warhol', 'erhu', 'byron', 'guitar', 'yili', 'prague', 'somalia', 'zephyr', 'suiren', 'coral', 'arctic', 'dew',
 								 'klee', 'dash', 'piano', 'yupei', 'pudding', 'nezha', 'flute', 'organ', 'spinel','charoite','annibale', 'myron',
@@ -2423,6 +2423,10 @@ flags = {
 	"CHENFENGDEMO": "chenfeng",
 	"XUNRUGlobal": "xun",
 	"chenfeng":"chenfeng",
+	"zadar": "zadar",
+	"canberra": "canberra",
+	"zadar_demo": "zadar",
+	"canberra_demo": "canberra",
 	"duchamp_ep_stdee": "duchamp",
 	"DUCHAMPEPSTDEE": "duchamp",
 	"agate_eea_ti_global": "agate",

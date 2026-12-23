@@ -1,0 +1,64 @@
+{
+  "device": "zadar",
+  "name": {
+    "zh": "REDMI Note 18 Pro 5G",
+    "en": "REDMI Note 18 Pro 5G"
+  },
+  "code": "",
+  "supports": [
+    "OS4.0"
+  ],
+  "android": [
+    "17.0"
+  ],
+  "type": "phone",
+  "miui": "no",
+  "merged": "no",
+  "branches": [
+    {
+      "name": {
+        "zh": "小米澎湃 OS 正式版",
+        "en": "Xiaomi HyperOS Stable"
+      },
+      "branchCode": "zadar",
+      "brand": "REDMI",
+      "device": {
+        "zh": "REDMI Note 18 Pro 5G",
+        "en": "REDMI Note 18 Pro 5G"
+      },
+      "idtag": "CnOO",
+      "tag": "CNXM",
+      "branchtag": "F",
+      "table": [
+        "os",
+        "android",
+        "release",
+        "aspatch",
+        "recovery",
+        "fastboot",
+        "ctelecom"
+      ],
+      "show": "1",
+      "carrier": [
+        "",
+        "chinatelecom",
+        "chinamobile",
+        "chinaunicom"
+      ],
+      "region": "cn",
+      "zone": "1",
+      "ep": "0",
+      "roms": {
+        "OS4.0.4.0.XHUCNXM": {
+          "os": "OS4.0.4.0.XHUCNXM",
+          "android": "17.0",
+          "release": "2026-12-22",
+          "aspatch": "2026-11-01",
+          "recovery": "zadar-ota_full-OS4.0.4.0.XHUCNXM-user-17.0-9ce22a46c2.zip",
+          "fastboot": "",
+          "ctelecom": ""
+        }
+      }
+    }
+  ]
+}

@@ -2713,12 +2713,14 @@
 				"supports": [
 					"OS1.0",
 					"OS2.0",
-					"OS3.0"
+					"OS3.0",
+					"OS4.0"
 				],
 				"android": [
 					"14.0",
 					"15.0",
-					"16.0"
+					"16.0",
+					"17.0"
 				]
 			},
 			{
@@ -3011,6 +3013,62 @@
 				],
 				"android": [
 					"16.0",
+					"17.0"
+				]
+			},
+			{
+				"code": "mist",
+				"image": "mist.png",
+				"name": {
+					"zh": "REDMI Note 18 5G",
+					"en": "REDMI Note 18 5G"
+				},
+				"series": {
+					"zh": "Redmi Note系列",
+					"en": "Redmi Note Series"
+				},
+				"supports": [
+					"OS3.0",
+					"OS4.0"
+				],
+				"android": [
+					"16.0",
+					"17.0"
+				]
+			},
+			{
+				"code": "zadar",
+				"image": "zadar.png",
+				"name": {
+					"zh": "REDMI Note 18 Pro 5G",
+					"en": "REDMI Note 18 Pro 5G"
+				},
+				"series": {
+					"zh": "Redmi Note系列",
+					"en": "Redmi Note Series"
+				},
+				"supports": [
+					"OS4.0"
+				],
+				"android": [
+					"17.0"
+				]
+			},
+			{
+				"code": "canberra",
+				"image": "canberra.png",
+				"name": {
+					"zh": "REDMI Note 18 Pro Max 5G",
+					"en": "REDMI Note 18 Pro Max 5G"
+				},
+				"series": {
+					"zh": "Redmi Note系列",
+					"en": "Redmi Note Series"
+				},
+				"supports": [
+					"OS4.0"
+				],
+				"android": [
 					"17.0"
 				]
 			},
