@@ -2423,6 +2423,7 @@ flags = {
 	"CHENFENGDEMO": "chenfeng",
 	"XUNRUGlobal": "xun",
 	"chenfeng":"chenfeng",
+	"hongkong_in_global": "hongkong",
 	"zadar": "zadar",
 	"canberra": "canberra",
 	"zadar_demo": "zadar",

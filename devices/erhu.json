@@ -6,10 +6,12 @@
 	},
 	"code": "DO",
 	"supports": [
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "tablet",
 	"miui": "no",
@@ -48,6 +50,14 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XDOCNXM": {
+					"os": "OS4.0.2.0.XDOCNXM",
+					"android": "17.0",
+					"release": "2026-12-21",
+					"aspatch": "2026-11-01",
+					"recovery": "erhu-ota_full-OS4.0.2.0.XDOCNXM-user-17.0-1492a376e5.zip",
+					"fastboot": ""
+				},
 				"OS3.0.303.0.WDOCNXM": {
 					"os": "OS3.0.303.0.WDOCNXM",
 					"android": "16.0",
