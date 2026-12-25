@@ -570,7 +570,7 @@
 					"release": "2026-12-14",
 					"aspatch": "2026-12-01",
 					"recovery": "nezha_tw_global-ota_full-OS4.0.2.0.XPATWXM-user-17.0-b6b953b30f.zip",
-					"fastboot": ""
+					"fastboot": "nezha_tw_global_images_OS4.0.2.0.XPATWXM_20261203.0000.00_17.0_tw_923ffb12fe.tgz"
 				},
 				"OS3.0.308.0.WPATWXM": {
 					"os": "OS3.0.308.0.WPATWXM",
@@ -666,7 +666,7 @@
 					"release": "2026-12-10",
 					"aspatch": "2026-12-01",
 					"recovery": "nezha_global-ota_full-OS4.0.6.0.XPAMIXM-user-17.0-91edc9badd.zip",
-					"fastboot": ""
+					"fastboot": "nezha_global_images_OS4.0.6.0.XPAMIXM_20261204.0000.00_17.0_global_994250c7bc.tgz"
 				},
 				"OS4.0.3.0.XPAMIXM": {
 					"os": "OS4.0.3.0.XPAMIXM",
@@ -921,7 +921,7 @@
 					"release": "2026-12-10",
 					"aspatch": "2026-12-01",
 					"recovery": "nezha_eea_global-ota_full-OS4.0.4.0.XPAEUXM-user-17.0-9547f6b4f3.zip",
-					"fastboot": ""
+					"fastboot": "nezha_eea_global_images_OS4.0.4.0.XPAEUXM_20261203.0000.00_17.0_eea_c549cbb6ba.tgz"
 				},
 				"OS4.0.3.0.XPAEUXM": {
 					"os": "OS4.0.3.0.XPAEUXM",
@@ -1105,7 +1105,7 @@
 					"release": "2026-12-14",
 					"aspatch": "2026-12-01",
 					"recovery": "nezha_ru_global-ota_full-OS4.0.2.0.XPARUXM-user-17.0-d8250f16c3.zip",
-					"fastboot": ""
+					"fastboot": "nezha_ru_global_images_OS4.0.2.0.XPARUXM_20261203.0000.00_17.0_ru_abfa7e9d37.tgz"
 				},
 				"OS3.0.308.0.WPARUXM": {
 					"os": "OS3.0.308.0.WPARUXM",
@@ -1259,6 +1259,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XPAIDXM": {
+					"os": "OS4.0.2.0.XPAIDXM",
+					"android": "17.0",
+					"release": "2026-12-21",
+					"aspatch": "2026-12-01",
+					"recovery": "nezha_id_global-ota_full-OS4.0.2.0.XPAIDXM-user-17.0-edbf5c4830.zip",
+					"fastboot": ""
+				},
 				"OS3.0.307.0.WPAIDXM": {
 					"os": "OS3.0.307.0.WPAIDXM",
 					"android": "16.0",
@@ -1345,7 +1353,7 @@
 					"release": "2026-12-14",
 					"aspatch": "2026-12-01",
 					"recovery": "nezha_tr_global-ota_full-OS4.0.2.0.XPATRXM-user-17.0-f16eecf5e7.zip",
-					"fastboot": ""
+					"fastboot": "nezha_tr_global_images_OS4.0.2.0.XPATRXM_20261203.0000.00_17.0_tr_a7f4503817.tgz"
 				},
 				"OS3.0.307.0.WPATRXM": {
 					"os": "OS3.0.307.0.WPATRXM",

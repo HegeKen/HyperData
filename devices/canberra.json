@@ -59,6 +59,49 @@
           "ctelecom": ""
         }
       }
+    },
+    {
+      "name": {
+        "zh": "小米澎湃 OS 演示机系统",
+        "en": "Xiaomi HyperOS China MiStore Demo"
+      },
+      "branchCode": "canberra_demo",
+      "brand": "REDMI",
+      "device": {
+        "zh": "REDMI Note 18 Pro Max 5G",
+        "en": "REDMI Note 18 Pro Max 5G"
+      },
+      "idtag": "CnOD",
+      "tag": "CNDM",
+      "branchtag": "F",
+      "table": [
+        "os",
+        "android",
+        "release",
+        "aspatch",
+        "recovery",
+        "fastboot"
+      ],
+      "show": "0",
+      "carrier": [
+        "",
+        "chinatelecom",
+        "chinamobile",
+        "chinaunicom"
+      ],
+      "region": "cn",
+      "zone": "1",
+      "ep": "0",
+      "roms": {
+        "OS4.0.2.0.XDUCNDM": {
+          "os": "OS4.0.2.0.XDUCNDM",
+          "android": "17.0",
+          "release": "2026-12-23",
+          "aspatch": "",
+          "recovery": "canberra_demo-ota_full-OS4.0.2.0.XDUCNDM-user-17.0-f9ba0043c1.zip",
+          "fastboot": ""
+        }
+      }
     }
   ]
 }
