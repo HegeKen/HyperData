@@ -8,12 +8,14 @@
 	"supports": [
 		"OS1.0",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "yes",
@@ -617,6 +619,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XMFEUXM": {
+					"os": "OS4.0.2.0.XMFEUXM",
+					"android": "17.0",
+					"release": "2026-12-23",
+					"aspatch": "2026-12-01",
+					"recovery": "aristotle_eea_global-ota_full-OS4.0.2.0.XMFEUXM-user-17.0-e778b7b844.zip",
+					"fastboot": ""
+				},
 				"OS3.0.5.0.WMFEUXM": {
 					"os": "OS3.0.5.0.WMFEUXM",
 					"android": "16.0",

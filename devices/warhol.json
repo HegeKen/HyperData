@@ -1109,6 +1109,46 @@
 					"fastboot": "warhol_lm_cr_global_images_OS3.0.302.0.WPSLMCR_20260415.0000.00_16.0_lm_cr_398fc83105.tgz"
 				}
 			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS 墨西哥Telcel运营商定制版",
+				"en": "Xiaomi HyperOS Mexico Telcel Carrier Edtion"
+			},
+			"branchCode": "warhol_mx_tc_global",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "Xiaomi 17T Pro",
+				"en": "Xiaomi 17T Pro"
+			},
+			"idtag": "MXTC",
+			"tag": "MXTC",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"tc"
+			],
+			"region": "mx",
+			"zone": "2",
+			"ep": "0",
+			"roms": {
+				"OS4.0.3.0.XPSMXTC": {
+					"os": "OS4.0.3.0.XPSMXTC",
+					"android": "17.0",
+					"release": "2026-12-29",
+					"aspatch": "2026-12-01",
+					"recovery": "warhol_mx_tc_global-ota_full-OS4.0.3.0.XPSMXTC-user-17.0-13b5bc3e6f.zip",
+					"fastboot": ""
+				}
+			}
 		}
 	]
 }
