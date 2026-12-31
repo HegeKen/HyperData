@@ -942,6 +942,46 @@
 					"fastboot": "chagall_lm_cr_global_images_OS3.0.302.0.WPTLMCR_20260416.0000.00_16.0_lm_cr_77a2bc30b6.tgz"
 				}
 			}
+		},
+		{
+			"name": {
+				"zh": "小米澎湃 OS 墨西哥Telcel运营商定制版",
+				"en": "Xiaomi HyperOS Mexico Telcel Carrier Edtion"
+			},
+			"branchCode": "chagall_mx_tc_global",
+			"brand": "Xiaomi",
+			"device": {
+				"zh": "Xiaomi 17T",
+				"en": "Xiaomi 17T"
+			},
+			"idtag": "MXTC",
+			"tag": "MXTC",
+			"branchtag": "F",
+			"table": [
+				"os",
+				"android",
+				"release",
+				"aspatch",
+				"recovery",
+				"fastboot"
+			],
+			"show": "1",
+			"carrier": [
+				"tc"
+			],
+			"region": "mx",
+			"zone": "2",
+			"ep": "0",
+			"roms": {
+				"OS4.0.1.0.XPTMXTC": {
+					"os": "OS4.0.1.0.XPTMXTC",
+					"android": "17.0",
+					"release": "2026-12-31",
+					"aspatch": "2026-11-01",
+					"recovery": "chagall_mx_tc_global-ota_full-OS4.0.1.0.XPTMXTC-user-17.0-78689fc4ea.zip",
+					"fastboot": ""
+				}
+			}
 		}
 	]
 }

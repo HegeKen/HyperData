@@ -2425,6 +2425,7 @@ flags = {
 	"chenfeng":"chenfeng",
 	"hongkong_in_global": "hongkong",
 	"warhol_mx_tc_global":"warhol",
+	"chagall_mx_tc_global": "chagall",
 	"zadar": "zadar",
 	"canberra": "canberra",
 	"zadar_demo": "zadar",
